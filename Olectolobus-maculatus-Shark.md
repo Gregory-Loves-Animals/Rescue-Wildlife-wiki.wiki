@@ -1,0 +1,2 @@
+![1000041842](https://github.com/user-attachments/assets/694e0ab9-dad3-4b03-9168-beac8f4e75dd)
+Diet? Piscivore. Enrichment type? Easy. Animations? Planned but they not yet. Model & texture? By Gregory Loves animals (me)
