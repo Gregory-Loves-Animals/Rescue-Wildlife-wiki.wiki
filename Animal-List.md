@@ -1,2 +1,2 @@
-[olectolobus maculatus Shark] (Olectolobus maculatus Shark)
-[Emu bird] (emu bird)
+[Olectolobus maculatus Shark] (Olectolobus maculatus Shark)
+[Emu bird] (Emu bird)
